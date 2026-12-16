@@ -213,7 +213,7 @@
         "url": "https://github.com/amd/skills.git",
         "path": "skills",
         "ref": "main",
-        "sha": "d4417422312c82d4761d3255b69bfcd411147cf3"
+        "sha": "418356118ba1c930149a8b7a5e3523729d78812d"
       },
       "skills": [
         "./local-ai-use",

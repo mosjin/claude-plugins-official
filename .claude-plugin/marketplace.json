@@ -1903,7 +1903,7 @@
         "url": "https://github.com/incident-io/skills.git",
         "path": "plugins/incident-io",
         "ref": "main",
-        "sha": "00f7d1dc80892deb1656f1cf577dd073a4a2de10"
+        "sha": "fb577c447ce0929ec695ac59c05867b2ff7c1781"
       },
       "homepage": "https://incident.io"
     },

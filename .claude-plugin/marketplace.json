@@ -1470,7 +1470,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/exa-labs/exa-mcp-server.git",
-        "sha": "15ffb50519e719dc791cdc750ce5ed1934c0a1ed"
+        "sha": "bbe98d3bafe9f6ed08e76d549e6947c34775296b"
       },
       "homepage": "https://exa.ai/docs/reference/exa-mcp"
     },

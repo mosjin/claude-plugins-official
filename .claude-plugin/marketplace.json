@@ -2807,7 +2807,7 @@
         "url": "https://github.com/pendo-io/claude-pendo-plugin.git",
         "path": "plugins/pendo-orchestrate",
         "ref": "main",
-        "sha": "a0f85260c61b93c4511f59545612323a41c3f845"
+        "sha": "0a079932a80d5f6e7c62e0ffb8e81badfc121eb1"
       },
       "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-orchestrate"
     },

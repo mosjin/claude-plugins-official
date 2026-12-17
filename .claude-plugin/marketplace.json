@@ -2656,7 +2656,7 @@
         "url": "https://github.com/NVIDIA/skills.git",
         "path": "plugins/nvidia-skills",
         "ref": "main",
-        "sha": "029363a2023c0b24b1a75ddbeac11cd286d74afb"
+        "sha": "28f599b73c5e68dc8a2d7e994be1b58f6c7d03ea"
       },
       "homepage": "https://build.nvidia.com/skills/"
     },

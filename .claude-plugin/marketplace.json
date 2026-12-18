@@ -3754,7 +3754,7 @@
         "url": "https://github.com/stripe/ai.git",
         "path": "providers/claude/plugin",
         "ref": "main",
-        "sha": "deae744bc0cbf6034b4b6f22f51c690b71a4e779"
+        "sha": "c7a0580169add3913fded64b9aeb6c43e87ca794"
       },
       "homepage": "https://github.com/stripe/ai/tree/main/providers/claude/plugin"
     },

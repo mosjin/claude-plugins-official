@@ -3002,7 +3002,7 @@
         "url": "https://github.com/pydantic/skills.git",
         "path": "plugins/ai",
         "ref": "main",
-        "sha": "238d97102650c1caa51f35027aee13c469c59542"
+        "sha": "8d3b5aea3737173fce7180cdd79ea8dbe23109d8"
       },
       "homepage": "https://github.com/pydantic/skills/tree/main/plugins/ai"
     },

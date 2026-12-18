@@ -3837,7 +3837,7 @@
         "url": "https://github.com/SynthFlowAI/AnthropicPlugin.git",
         "path": "plugins/synthflow",
         "ref": "main",
-        "sha": "205871ee83508502d2c982ee1bb7e65a2a29190b"
+        "sha": "fc35fc68cc356512f2465213b0b9d8e347849163"
       },
       "homepage": "https://synthflow.ai"
     },

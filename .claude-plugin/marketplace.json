@@ -4351,7 +4351,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ActiveCampaign/activecampaign-plugin.git",
-        "sha": "0ff858728bc52aee335d5475b0d4eb5f3a9589b0"
+        "sha": "d8650125cda6a3ee0cef0476f240c8463891a685"
       },
       "homepage": "https://www.activecampaign.com"
     },
